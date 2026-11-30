@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erikgeiger1998.github.io/wordfall/sitemap.xml
